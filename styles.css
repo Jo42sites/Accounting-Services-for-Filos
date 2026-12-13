@@ -5231,3 +5231,310 @@ button {
   }
 }
 
+/* =========================================================
+   Combined services + audience explorer
+   ========================================================= */
+
+.merged-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.merged-head .page-lead {
+  max-width: 66ch;
+}
+
+.explorer-merged {
+  display: block;
+  margin-top: 0;
+}
+
+.explorer-merged .explorer-picker {
+  position: static;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.7rem;
+  padding: 0;
+  overflow: visible;
+  scroll-snap-type: none;
+}
+
+.picker-group {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.picker-label {
+  color: var(--teal);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.picker-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.explorer-merged .explorer-option {
+  flex: none;
+  width: 100%;
+}
+
+.explorer-merged .explorer-option .option-arrow {
+  display: none;
+}
+
+.explorer-merged .explorer-panels {
+  margin-top: 0.7rem;
+}
+
+.explorer-merged[data-explorer="service"] .explorer-panel,
+.explorer-merged[data-explorer="audience"] .explorer-panel {
+  grid-template-columns: 1fr;
+}
+
+.explorer-merged[data-explorer="service"] .panel-art,
+.explorer-merged[data-explorer="audience"] .panel-art {
+  min-height: 130px;
+  padding: 1rem;
+}
+
+.explorer-merged[data-explorer="service"] .panel-art::before,
+.explorer-merged[data-explorer="audience"] .panel-art::before {
+  width: 120px;
+  height: 120px;
+  box-shadow:
+    0 0 0 18px rgba(16, 42, 67, 0.025),
+    0 0 0 36px rgba(16, 42, 67, 0.015);
+}
+
+.explorer-merged[data-explorer="service"] .panel-art-icon,
+.explorer-merged[data-explorer="audience"] .panel-art-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+}
+
+.explorer-merged[data-explorer="service"] .panel-art-icon svg,
+.explorer-merged[data-explorer="audience"] .panel-art-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.explorer-merged[data-explorer="service"] .panel-art-icon.is-emoji,
+.explorer-merged[data-explorer="audience"] .panel-art-icon.is-emoji {
+  font-size: 1.9rem;
+}
+
+.explorer-merged[data-explorer="service"] .panel-copy,
+.explorer-merged[data-explorer="audience"] .panel-copy {
+  justify-content: center;
+  padding: 1.05rem 1.2rem;
+}
+
+.explorer-merged[data-explorer="service"] .panel-copy .eyebrow,
+.explorer-merged[data-explorer="audience"] .panel-copy .eyebrow,
+.explorer-merged[data-explorer="audience"] .panel-copy h2.eyebrow {
+  font-size: 1.35rem;
+  letter-spacing: 0.08em;
+}
+
+.explorer-merged .panel-copy > p {
+  max-width: 74ch;
+  margin-top: 0.3rem;
+  color: var(--ink-soft);
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.explorer-merged .includes-grid {
+  grid-template-columns: 1fr 1fr;
+  gap: 0.3rem 0.8rem;
+  margin-top: 0.65rem;
+  padding-top: 0.6rem;
+}
+
+.explorer-merged[data-explorer="service"] .includes-grid li,
+.explorer-merged[data-explorer="audience"] .includes-grid li {
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.explorer-merged .panel-meta {
+  margin-top: 0.65rem;
+  padding-top: 0.6rem;
+}
+
+.explorer-merged .panel-best {
+  font-size: 0.74rem;
+}
+
+.explorer-merged .panel-meta .btn {
+  padding: 0.5rem 0.85rem;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 340px) {
+  .picker-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 1051px) {
+  .merged-head {
+    margin-bottom: 0.75rem;
+  }
+
+  .explorer-merged .explorer-picker {
+    gap: 0.5rem;
+  }
+
+  .picker-group {
+    gap: 0.22rem;
+  }
+
+  .picker-label {
+    font-size: 0.62rem;
+  }
+
+  .picker-row {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+
+  .explorer-merged .explorer-option {
+    gap: 0.45rem;
+    padding: 0.55rem 0.55rem;
+    border-radius: 10px;
+  }
+
+  .explorer-merged .explorer-option:hover {
+    transform: translateY(-2px);
+  }
+
+  .explorer-merged .explorer-option .icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+  }
+
+  .explorer-merged .explorer-option .icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .explorer-merged .explorer-option .icon.is-emoji {
+    font-size: 0.95rem;
+  }
+
+  .explorer-merged .explorer-option strong {
+    font-size: 0.78rem;
+    line-height: 1.2;
+  }
+
+  .explorer-merged .explorer-option small {
+    margin-top: 0.02rem;
+    font-size: 0.62rem;
+    line-height: 1.2;
+  }
+
+  .explorer-merged .explorer-panels {
+    margin-top: 0.6rem;
+  }
+
+  .explorer-merged[data-explorer="service"] .explorer-panel,
+  .explorer-merged[data-explorer="audience"] .explorer-panel {
+    grid-template-columns: 0.3fr 1.7fr;
+    min-height: 244px;
+    border-radius: 20px;
+  }
+
+  .explorer-merged[data-explorer="service"] .panel-art,
+  .explorer-merged[data-explorer="audience"] .panel-art {
+    min-height: 0;
+    padding: 1.1rem;
+  }
+
+  .explorer-merged[data-explorer="service"] .panel-art::before,
+  .explorer-merged[data-explorer="audience"] .panel-art::before {
+    width: 156px;
+    height: 156px;
+    box-shadow:
+      0 0 0 22px rgba(16, 42, 67, 0.025),
+      0 0 0 44px rgba(16, 42, 67, 0.015);
+  }
+
+  .explorer-merged[data-explorer="service"] .panel-art-icon,
+  .explorer-merged[data-explorer="audience"] .panel-art-icon {
+    width: 84px;
+    height: 84px;
+    border-radius: 22px;
+  }
+
+  .explorer-merged[data-explorer="service"] .panel-art-icon svg,
+  .explorer-merged[data-explorer="audience"] .panel-art-icon svg {
+    width: 40px;
+    height: 40px;
+  }
+
+  .explorer-merged[data-explorer="service"] .panel-art-icon.is-emoji,
+  .explorer-merged[data-explorer="audience"] .panel-art-icon.is-emoji {
+    font-size: 2.5rem;
+  }
+
+  .explorer-merged[data-explorer="service"] .panel-copy,
+  .explorer-merged[data-explorer="audience"] .panel-copy {
+    padding: 1.1rem 1.45rem;
+  }
+
+  .explorer-merged[data-explorer="service"] .panel-copy .eyebrow,
+  .explorer-merged[data-explorer="audience"] .panel-copy .eyebrow {
+    font-size: 1.4rem;
+  }
+
+  .explorer-merged .panel-copy > p {
+    margin-top: 0.25rem;
+    font-size: 0.86rem;
+    line-height: 1.55;
+  }
+
+  .explorer-merged .includes-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.28rem 0.9rem;
+    margin-top: 0.65rem;
+    padding-top: 0.6rem;
+  }
+
+  .explorer-merged[data-explorer="service"] .includes-grid li,
+  .explorer-merged[data-explorer="audience"] .includes-grid li {
+    font-size: 0.85rem;
+    line-height: 1.45;
+  }
+
+  .explorer-merged .panel-meta {
+    margin-top: 0.65rem;
+    padding-top: 0.6rem;
+  }
+
+  .explorer-merged .panel-best {
+    font-size: 0.76rem;
+  }
+
+  .explorer-merged .panel-meta .btn {
+    padding: 0.52rem 0.9rem;
+    font-size: 0.83rem;
+  }
+
+  .services-includes-label {
+    margin-top: 0.75rem;
+  }
+}
+
+

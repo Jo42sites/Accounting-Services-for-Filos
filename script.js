@@ -192,6 +192,12 @@
     });
 
     var requested = paramName ? new URLSearchParams(window.location.search).get(paramName) : null;
+
+    if (!requested && paramName === "service") {
+      var audienceParam = new URLSearchParams(window.location.search).get("audience");
+      if (audienceParam) requested = "who-" + audienceParam;
+    }
+
     var initial = requested
       ? tabs.find(function (tab) {
           return tab.getAttribute("data-key") === requested;
