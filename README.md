@@ -20,13 +20,13 @@ Then visit <http://localhost:4173>. `serve.py` disables browser caching so page 
 | File | Purpose |
 | --- | --- |
 | `index.html` | Short landing page: hero and one four-card visual directory |
-| `services.html` | Accordion directory: expand a service or an audience, then open its inclusions and next step |
+| `services.html` | Two collapsed accordion lists — services and who we help — with names only |
 | `who-we-help.html` | Redirect that preserves old audience links and sends visitors to the combined page |
 | `pricing.html` | Visual plan cards, annual toggle, and one-time services |
 | `faq.html` | Accordion answers grouped by onboarding, taxes, working together, and billing |
 | `contact.html` | Consult request form, direct contact details, and next steps |
 | `styles.css` | Shared design system, layout, and responsive rules |
-| `script.js` | Mobile nav, service/audience accordions, pricing toggle, plan prefill, form validation |
+| `script.js` | Mobile nav, pricing toggle, plan prefill, form validation |
 | `serve.py` | Local preview server with caching disabled |
 | `favicon.svg` | Browser tab icon |
 | `dm-sans-latin.woff2` / `fraunces-latin.woff2` | Self-hosted font files |
@@ -37,10 +37,9 @@ No build step, framework, or dependencies. It works as a static site on Netlify,
 
 - Every page has its own `<head>`, header, main content, and footer.
 - When adding a nav item or changing contact details, update the header and footer on each page. They are duplicated on purpose so the site works without JavaScript and is easy to host anywhere.
-- The header uses a plain **Contact** link instead of a repeated booking button. Booking actions live in context: the homepage hero, the service/audience detail panel, the FAQ side card, the pricing plan buttons, or the contact form.
+- The header uses a plain **Contact** link instead of a repeated booking button. Booking actions live in context: the homepage hero, the services directory, the FAQ side card, the pricing plan buttons, or the contact form.
 - Pricing plan buttons link to `contact.html?plan=Starter`, `?plan=Growth`, or `?plan=Complete`. `script.js` reads the query string and pre-fills the form note.
-- Service links use deep links such as `services.html?service=bir#service-explorer`; the matching accordion item opens automatically.
-- Audience deep links use `services.html?service=who-ofws#service-explorer`. The old `who-we-help.html?audience=ofws` URL redirects to the matching audience.
+- The old `who-we-help.html?audience=ofws` URL redirects to `services.html#service-explorer`.
 - The homepage intentionally links out to the four main pages instead of repeating their content.
 
 ## Before publishing — replace the placeholders
@@ -78,8 +77,8 @@ Fonts are self-hosted at the site root so every browser and device renders the s
 
 - Semantic landmarks, skip links, breadcrumb navigation, and visible focus styles.
 - Mobile menu supports Escape and closes when a link is chosen.
-- The combined service and audience accordions are native `<details>` elements, so they work with a keyboard and without JavaScript; the page keeps only one item open per group.
+- The services and audience lists are native `<details>` elements, collapsed by default, so they work with a keyboard and without JavaScript.
 - Form errors are announced and tied to their fields.
 - Animations respect `prefers-reduced-motion`.
-- Without JavaScript, all explorer panels remain visible, so no content is lost; the form falls back to `mailto:`.
+- Without JavaScript, both service lists remain available as native `<details>` elements, so no content is lost; the form falls back to `mailto:`.
 - The homepage directory, footer, and header now contain one link per major page, avoiding repeated service and pricing lists.

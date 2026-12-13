@@ -216,52 +216,6 @@
     }
   });
 
-  /* ---------- Service / audience accordions ---------- */
-
-  var accordionItems = Array.prototype.slice.call(document.querySelectorAll(".accordion-item"));
-
-  if (accordionItems.length) {
-    accordionItems.forEach(function (item) {
-      item.addEventListener("toggle", function () {
-        if (!item.open) return;
-
-        var group = item.closest(".accordion-group");
-        if (group) {
-          Array.prototype.forEach.call(group.querySelectorAll(".accordion-item"), function (other) {
-            if (other !== item) other.open = false;
-          });
-        }
-
-        var key = item.getAttribute("data-key");
-        if (key) {
-          var url = new URL(window.location.href);
-          url.searchParams.set("service", key);
-          window.history.replaceState(null, "", url);
-        }
-      });
-    });
-
-    var accordionParams = new URLSearchParams(window.location.search);
-    var requestedKey = accordionParams.get("service");
-
-    if (!requestedKey && accordionParams.get("audience")) {
-      requestedKey = "who-" + accordionParams.get("audience");
-    }
-
-    if (requestedKey) {
-      var requestedItem = accordionItems.find(function (item) {
-        return item.getAttribute("data-key") === requestedKey;
-      });
-
-      if (requestedItem) {
-        var requestedGroup = requestedItem.closest(".accordion-group");
-        if (requestedGroup) requestedGroup.open = true;
-        requestedItem.open = true;
-        requestedItem.scrollIntoView({ block: "center" });
-      }
-    }
-  }
-
   /* ---------- Plan links prefill ---------- */
 
   var planInput = document.getElementById("plan");

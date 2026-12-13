@@ -5826,5 +5826,110 @@ button {
   }
 }
 
+/* Services + audience directory: collapsed groups, names only */
+
+.directory-layout {
+  margin-top: 1.2rem;
+}
+
+.directory-layout .accordion-group-summary {
+  min-height: 78px;
+  padding: 1rem 1.1rem;
+  gap: 0.8rem;
+}
+
+.directory-layout .group-icon {
+  width: 42px;
+  height: 42px;
+  font-size: 1.25rem;
+}
+
+.directory-layout .group-title {
+  font-size: 1.35rem;
+}
+
+.directory-layout .group-chevron {
+  margin-left: auto;
+}
+
+.directory-list {
+  display: grid;
+  padding: 0.3rem 0.7rem 0.6rem;
+}
+
+.directory-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.55rem 0.35rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.directory-list li:last-child {
+  border-bottom: 0;
+}
+
+.directory-list .acc-icon {
+  width: 32px;
+  height: 32px;
+}
+
+.directory-list .acc-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.directory-list .acc-icon.is-emoji {
+  font-size: 1rem;
+}
+
+@media (min-width: 781px) {
+  .directory-layout {
+    align-items: stretch;
+  }
+
+  .directory-layout .accordion-group {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .directory-layout .accordion-group:not([open]) .accordion-group-summary {
+    min-height: 370px;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    padding: 2rem;
+    text-align: center;
+    background:
+      radial-gradient(circle at 50% 38%, rgba(233, 180, 76, 0.16), transparent 60%),
+      var(--cream);
+  }
+
+  .directory-layout .accordion-group:not([open]) .group-icon {
+    width: 82px;
+    height: 82px;
+    border-radius: 22px;
+    font-size: 2.3rem;
+    box-shadow: 0 22px 40px -26px rgba(16, 42, 67, 0.55);
+  }
+
+  .directory-layout .accordion-group:not([open]) .group-title {
+    font-size: 2rem;
+  }
+
+  .directory-layout .accordion-group:not([open]) .group-chevron {
+    width: 11px;
+    height: 11px;
+    margin: 0.35rem 0 0;
+  }
+}
+
+
+
 
 
