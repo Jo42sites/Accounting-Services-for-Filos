@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en-PH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Balanse Accounting for Filipinos</title>
+  <meta name="description" content="Free 20-minute accounting consultation. Remote across the Philippines and abroad. Email hello@balanse.ph or message us on WhatsApp or mobile.">
+  <meta name="theme-color" content="#102a43">
+  <meta property="og:title" content="Contact | Balanse">
+  <meta property="og:description" content="Free 20-minute consultation about bookkeeping, BIR compliance, payroll, or tax support.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_PH">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+          <rect width="44" height="44" rx="13" fill="currentColor"></rect>
+          <path d="M22 10.5v22M14.5 34h15" stroke="#f7f1e6" stroke-width="2.3" stroke-linecap="round"></path>
+          <path d="M10 17.5h24" stroke="#e9b44c" stroke-width="2.3" stroke-linecap="round"></path>
+          <path d="M10 17.5 6.8 23a3.4 3.4 0 0 0 6.4 0L10 17.5ZM34 17.5 30.8 23a3.4 3.4 0 0 0 6.4 0L34 17.5Z" fill="none" stroke="#f7f1e6" stroke-width="2.1" stroke-linejoin="round"></path>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Balanse<span class="brand-dot">.</span></span>
+          <span class="brand-tag">Accounting for Filipinos</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="who-we-help.html">Who we help</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <h1 class="sr-only">Contact</h1>
+
+
+    <section class="section" style="padding-top:clamp(2.5rem,5vw,4rem);padding-bottom:clamp(2.5rem,5vw,4rem);">
+      <div class="container">
+        <div class="contact-panel contact-panel-solo" data-reveal>
+          <div class="form-card">
+            <h2>Request a consultation</h2>
+            <p class="form-sub">Tell us a little about you. We'll reply with a few time slots.</p>
+
+            <form id="consult-form" action="mailto:hello@balanse.ph" method="post" enctype="text/plain" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Your name <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="name" name="name" autocomplete="name" placeholder="Juan Dela Cruz" required>
+                  <p class="field-error" id="name-error"></p>
+                </div>
+                <div class="field">
+                  <label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+                  <input type="email" id="email" name="email" autocomplete="email" placeholder="juan@email.com" required>
+                  <p class="field-error" id="email-error"></p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="phone">WhatsApp / mobile <span class="optional">(optional)</span></label>
+                  <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+34 6XX XXX XXX">
+                  <p class="field-error" id="phone-error"></p>
+                </div>
+                <div class="field">
+                  <label for="service">What do you need help with?</label>
+                  <select id="service" name="service">
+                    <option>Not sure yet</option>
+                    <option>Bookkeeping &amp; financial statements</option>
+                    <option>BIR tax compliance</option>
+                    <option>Business registration &amp; permits</option>
+                    <option>Payroll &amp; contributions</option>
+                    <option>Freelancer / OFW taxes</option>
+                    <option>Tax planning &amp; BIR support</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Tell us about your business <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="4" placeholder="Selling online, freelancing, or running a small shop? What's the biggest paperwork headache right now?" required></textarea>
+                <p class="field-error" id="message-error"></p>
+              </div>
+
+              <input type="hidden" id="plan" name="plan" value="">
+              <p class="plan-note" id="plan-note" hidden></p>
+
+              <button class="btn btn-gold btn-block" type="submit">Request a consultation</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+              <p class="form-note">Prefer to chat? Message us on WhatsApp at <a href="tel:+34614016005">+34 614 016 005</a>.</p>
+            </form>
+          </div>
+        </div>
+
+        <div class="section-head" style="margin-top:1.5rem;" data-reveal>
+          <p class="eyebrow">What happens next</p>
+        </div>
+
+        <div class="next-steps" data-reveal>
+          <div class="next-step">
+            <span>01</span>
+            <h3>We reply within one business day</h3>
+            <p>We'll suggest a few times for a 20-minute call.</p>
+          </div>
+          <div class="next-step">
+            <span>02</span>
+            <h3>We talk through what you need</h3>
+            <p>We'll point out what's urgent and what can wait.</p>
+          </div>
+          <div class="next-step">
+            <span>03</span>
+            <h3>You get a fixed quote</h3>
+            <p>Scope, monthly fee, and an onboarding checklist, in writing.</p>
+          </div>
+        </div>
+
+        <p class="section-lead" style="margin-top:1.25rem;" data-reveal>Still comparing? <a class="text-link" href="faq.html">Read the FAQ</a> or <a class="text-link" href="pricing.html">see plans</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="index.html">
+          <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+            <rect width="44" height="44" rx="13" fill="currentColor"></rect>
+            <path d="M22 10.5v22M14.5 34h15" stroke="#f7f1e6" stroke-width="2.3" stroke-linecap="round"></path>
+            <path d="M10 17.5h24" stroke="#e9b44c" stroke-width="2.3" stroke-linecap="round"></path>
+            <path d="M10 17.5 6.8 23a3.4 3.4 0 0 0 6.4 0L10 17.5ZM34 17.5 30.8 23a3.4 3.4 0 0 0 6.4 0L34 17.5Z" fill="none" stroke="#f7f1e6" stroke-width="2.1" stroke-linejoin="round"></path>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">Balanse<span class="brand-dot">.</span></span>
+            <span class="brand-tag">Accounting for Filipinos</span>
+          </span>
+        </a>
+        <p>Accounting, tax, and payroll support for Filipinos, wherever you are.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="who-we-help.html">Who we help</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Get in touch</h3>
+        <ul class="footer-contact">
+          <li><a href="mailto:hello@balanse.ph">hello@balanse.ph</a></li>
+          <li><a href="tel:+34614016005">+34 614 016 005</a></li>
+          <li>Mon–Fri, 9:00am–6:00pm CET</li>
+          <li>Remote-first · Serving PH &amp; abroad</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> Balanse. All rights reserved.</p>
+      <p class="footer-disclaimer">General information on this site is not a substitute for professional advice. Engagement terms are confirmed in writing.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
