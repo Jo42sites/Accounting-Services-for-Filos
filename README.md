@@ -20,13 +20,13 @@ Then visit <http://localhost:4173>. `serve.py` disables browser caching so page 
 | File | Purpose |
 | --- | --- |
 | `index.html` | Short landing page: hero and one four-card visual directory |
-| `services.html` | Two collapsed accordion lists — services and who we help — with names only |
+| `services.html` | Two-level accordion directory: open Services or Who we help, then expand an item for its name-only sub-list |
 | `who-we-help.html` | Redirect that preserves old audience links and sends visitors to the combined page |
 | `pricing.html` | Visual plan cards, annual toggle, and one-time services |
 | `faq.html` | Accordion answers grouped by onboarding, taxes, working together, and billing |
 | `contact.html` | Consult request form, direct contact details, and next steps |
 | `styles.css` | Shared design system, layout, and responsive rules |
-| `script.js` | Mobile nav, pricing toggle, plan prefill, form validation |
+| `script.js` | Mobile nav, one-open-at-a-time directory dropdowns, pricing toggle, plan prefill, form validation |
 | `serve.py` | Local preview server with caching disabled |
 | `favicon.svg` | Browser tab icon |
 | `dm-sans-latin.woff2` / `fraunces-latin.woff2` | Self-hosted font files |
@@ -37,6 +37,7 @@ No build step, framework, or dependencies. It works as a static site on Netlify,
 
 - Every page has its own `<head>`, header, main content, and footer.
 - When adding a nav item or changing contact details, update the header and footer on each page. They are duplicated on purpose so the site works without JavaScript and is easy to host anywhere.
+- The services directory uses two levels: open **Services** or **Who we help**, then open an item to reveal its sub-list. The sub-lists live in `services.html`; edit the `<li>` items there to change what appears.
 - The header uses a plain **Contact** link instead of a repeated booking button. Booking actions live in context: the homepage hero, the services directory, the FAQ side card, the pricing plan buttons, or the contact form.
 - Pricing plan buttons link to `contact.html?plan=Starter`, `?plan=Growth`, or `?plan=Complete`. `script.js` reads the query string and pre-fills the form note.
 - The old `who-we-help.html?audience=ofws` URL redirects to `services.html#service-explorer`.
@@ -77,7 +78,7 @@ Fonts are self-hosted at the site root so every browser and device renders the s
 
 - Semantic landmarks, skip links, breadcrumb navigation, and visible focus styles.
 - Mobile menu supports Escape and closes when a link is chosen.
-- The services and audience lists are native `<details>` elements, collapsed by default, so they work with a keyboard and without JavaScript.
+- The services and audience lists are native `<details>` elements, collapsed by default, so they work with a keyboard and without JavaScript. Opening one item closes its sibling.
 - Form errors are announced and tied to their fields.
 - Animations respect `prefers-reduced-motion`.
 - Without JavaScript, both service lists remain available as native `<details>` elements, so no content is lost; the form falls back to `mailto:`.
