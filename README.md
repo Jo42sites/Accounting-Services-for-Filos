@@ -20,7 +20,7 @@ Then visit <http://localhost:4173>. `serve.py` disables browser caching so page 
 | File | Purpose |
 | --- | --- |
 | `index.html` | Short landing page: hero and one four-card visual directory |
-| `services.html` | Two-level accordion directory: Services and Who we help start open; expand a row for its name-only sub-list |
+| `services.html` | Static two-column groups — Services and Who we help — with expandable name-only rows |
 | `who-we-help.html` | Redirect that preserves old audience links and sends visitors to the combined page |
 | `pricing.html` | Visual plan cards, annual toggle, and one-time services |
 | `faq.html` | Accordion answers grouped by onboarding, taxes, working together, and billing |
@@ -78,7 +78,7 @@ Fonts are self-hosted at the site root so every browser and device renders the s
 
 - Semantic landmarks, skip links, breadcrumb navigation, and visible focus styles.
 - Mobile menu supports Escape and closes when a link is chosen.
-- The services and audience lists are native `<details>` elements. The two groups start open and individual rows start closed, so the page works with a keyboard and without JavaScript. Opening one row closes its sibling.
+- The services and audience group headings are static. Individual rows use native `<details>` elements and start closed, so opening one closes its sibling.
 - Form errors are announced and tied to their fields.
 - Animations respect `prefers-reduced-motion`.
 - Without JavaScript, both service lists remain available as native `<details>` elements, so no content is lost; the form falls back to `mailto:`.

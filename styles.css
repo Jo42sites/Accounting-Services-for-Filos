@@ -5568,7 +5568,7 @@ button {
   gap: 0.7rem;
   padding: 0.7rem 0.9rem;
   background: var(--cream);
-  cursor: pointer;
+  cursor: default;
   list-style: none;
 }
 
@@ -5972,47 +5972,7 @@ button {
   color: var(--teal);
 }
 
-@media (min-width: 781px) {
-  .directory-layout {
-    align-items: stretch;
-  }
 
-  .directory-layout .accordion-group {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .directory-layout .accordion-group:not([open]) .accordion-group-summary {
-    min-height: 370px;
-    flex: 1;
-    flex-direction: column;
-    justify-content: center;
-    gap: 1rem;
-    padding: 2rem;
-    text-align: center;
-    background:
-      radial-gradient(circle at 50% 38%, rgba(233, 180, 76, 0.16), transparent 60%),
-      var(--cream);
-  }
-
-  .directory-layout .accordion-group:not([open]) .group-icon {
-    width: 82px;
-    height: 82px;
-    border-radius: 22px;
-    font-size: 2.3rem;
-    box-shadow: 0 22px 40px -26px rgba(16, 42, 67, 0.55);
-  }
-
-  .directory-layout .accordion-group:not([open]) .group-title {
-    font-size: 2rem;
-  }
-
-  .directory-layout .accordion-group:not([open]) .group-chevron {
-    width: 11px;
-    height: 11px;
-    margin: 0.35rem 0 0;
-  }
-}
 
 
 
