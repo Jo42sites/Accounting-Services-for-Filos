@@ -21,7 +21,6 @@ Then visit <http://localhost:4173>. `serve.py` disables browser caching so page 
 | --- | --- |
 | `index.html` | Short landing page: hero and one four-card visual directory |
 | `services.html` | Static two-column groups — Services and Who we help — with expandable name-only rows |
-| `who-we-help.html` | Redirect that preserves old audience links and sends visitors to the combined page |
 | `pricing.html` | Visual plan cards, annual toggle, and one-time services |
 | `faq.html` | Accordion answers grouped by onboarding, taxes, working together, and billing |
 | `contact.html` | Consult request form, direct contact details, and next steps |
@@ -40,7 +39,6 @@ No build step, framework, or dependencies. It works as a static site on Netlify,
 - The services directory uses two levels: open **Services** or **Who we help**, then open an item to reveal its sub-list. The sub-lists live in `services.html`; edit the `<li>` items there to change what appears.
 - The header uses a plain **Contact** link instead of a repeated booking button. Booking actions live in context: the homepage hero, the services directory, the FAQ side card, the pricing plan buttons, or the contact form.
 - Pricing plan buttons link to `contact.html?plan=Starter`, `?plan=Growth`, or `?plan=Complete`. `script.js` reads the query string and pre-fills the form note.
-- The old `who-we-help.html?audience=ofws` URL redirects to `services.html#service-explorer`.
 - The homepage intentionally links out to the four main pages instead of repeating their content.
 
 ## Before publishing — replace the placeholders
