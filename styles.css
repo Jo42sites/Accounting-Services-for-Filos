@@ -5535,6 +5535,296 @@ button {
   .services-includes-label {
     margin-top: 0.75rem;
   }
+
+  #service-explorer {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
 }
+
+/* =========================================================
+   Services + audience accordion
+   ========================================================= */
+
+.accordion-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.accordion-group {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+}
+
+.accordion-group-summary {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.7rem 0.9rem;
+  background: var(--cream);
+  cursor: pointer;
+  list-style: none;
+}
+
+.accordion-group-summary::-webkit-details-marker,
+.accordion-trigger::-webkit-details-marker {
+  display: none;
+}
+
+.group-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: var(--white);
+  font-size: 1.1rem;
+  line-height: 1;
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.group-title {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.group-title small {
+  margin-top: 0.12rem;
+  color: var(--muted);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.group-count {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.group-chevron,
+.acc-chevron {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-right: 2px solid var(--ink-soft);
+  border-bottom: 2px solid var(--ink-soft);
+  transform: rotate(45deg);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.group-chevron {
+  margin: 0 0.15rem 0.25rem 0.1rem;
+}
+
+.acc-chevron {
+  margin: 0 0.2rem 0.25rem auto;
+}
+
+.accordion-group[open] > .accordion-group-summary .group-chevron {
+  margin-top: 0.35rem;
+  margin-bottom: 0;
+  transform: rotate(225deg);
+}
+
+.accordion-item[open] > .accordion-trigger .acc-chevron {
+  margin-top: 0.35rem;
+  margin-bottom: 0;
+  border-color: var(--teal);
+  transform: rotate(225deg);
+}
+
+.accordion-group-summary:hover .group-chevron,
+.accordion-trigger:hover .acc-chevron {
+  border-color: var(--teal);
+}
+
+.accordion-group-body {
+  padding: 0.25rem 0.55rem 0.55rem;
+}
+
+.accordion-item {
+  border-bottom: 1px solid var(--line);
+}
+
+.accordion-item:last-child {
+  border-bottom: 0;
+}
+
+.accordion-trigger {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.45rem 0.3rem;
+  cursor: pointer;
+  list-style: none;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.accordion-trigger:hover {
+  background: rgba(16, 42, 67, 0.035);
+}
+
+.accordion-item[open] > .accordion-trigger {
+  background: rgba(233, 180, 76, 0.09);
+}
+
+.acc-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  border-radius: 9px;
+}
+
+.acc-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.acc-icon.is-emoji {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.acc-text {
+  min-width: 0;
+}
+
+.acc-text strong {
+  display: block;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.acc-text small {
+  display: block;
+  margin-top: 0.08rem;
+  color: var(--muted);
+  font-size: 0.67rem;
+  line-height: 1.25;
+}
+
+.accordion-body {
+  padding: 0.1rem 0.45rem 0.8rem 2.6rem;
+}
+
+.accordion-body > p {
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.acc-includes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.22rem 0.8rem;
+  margin-top: 0.45rem;
+}
+
+.acc-includes li {
+  position: relative;
+  padding-left: 1rem;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.acc-includes li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--teal);
+  font-weight: 700;
+}
+
+.acc-best {
+  margin-top: 0.45rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
+.acc-best strong {
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.accordion-body .text-link {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+}
+
+.accordion-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1.2rem;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.accordion-foot .eyebrow {
+  font-size: 0.68rem;
+}
+
+.accordion-perks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.9rem;
+}
+
+.accordion-perks li {
+  position: relative;
+  padding-left: 1rem;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.accordion-perks li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--teal);
+  font-weight: 700;
+}
+
+@media (max-width: 780px) {
+  .accordion-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .accordion-body {
+    padding-left: 0.45rem;
+  }
+}
+
 
 
