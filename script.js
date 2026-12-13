@@ -216,6 +216,25 @@
     }
   });
 
+  /* ---------- Service / audience sub-lists ---------- */
+
+  var directoryItems = Array.prototype.slice.call(document.querySelectorAll(".directory-item"));
+
+  if (directoryItems.length) {
+    directoryItems.forEach(function (item) {
+      item.addEventListener("toggle", function () {
+        if (!item.open) return;
+
+        var group = item.closest(".accordion-group");
+        if (!group) return;
+
+        Array.prototype.forEach.call(group.querySelectorAll(".directory-item"), function (other) {
+          if (other !== item) other.open = false;
+        });
+      });
+    });
+  }
+
   /* ---------- Plan links prefill ---------- */
 
   var planInput = document.getElementById("plan");
