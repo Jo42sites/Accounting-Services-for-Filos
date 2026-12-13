@@ -20,13 +20,13 @@ Then visit <http://localhost:4173>. `serve.py` disables browser caching so page 
 | File | Purpose |
 | --- | --- |
 | `index.html` | Short landing page: hero and one four-card visual directory |
-| `services.html` | Interactive service explorer: one visual picker opens each service's full details |
-| `who-we-help.html` | Audience picker with only the people types and their help offers |
+| `services.html` | Combined services and audience explorer: pick a service or a people type, then read the full details in one panel |
+| `who-we-help.html` | Redirect that preserves old audience links and sends visitors to the combined explorer |
 | `pricing.html` | Visual plan cards, annual toggle, and one-time services |
 | `faq.html` | Accordion answers grouped by onboarding, taxes, working together, and billing |
 | `contact.html` | Consult request form, direct contact details, and next steps |
 | `styles.css` | Shared design system, layout, and responsive rules |
-| `script.js` | Mobile nav, scroll effects, service/audience explorers, pricing toggle, plan prefill, form validation |
+| `script.js` | Mobile nav, combined service/audience explorer, pricing toggle, plan prefill, form validation |
 | `serve.py` | Local preview server with caching disabled |
 | `favicon.svg` | Browser tab icon |
 | `dm-sans-latin.woff2` / `fraunces-latin.woff2` | Self-hosted font files |
@@ -39,8 +39,8 @@ No build step, framework, or dependencies. It works as a static site on Netlify,
 - When adding a nav item or changing contact details, update the header and footer on each page. They are duplicated on purpose so the site works without JavaScript and is easy to host anywhere.
 - The header uses a plain **Contact** link instead of a repeated booking button. Booking actions live in context: the homepage hero, the service/audience detail panel, the FAQ side card, the pricing plan buttons, or the contact form.
 - Pricing plan buttons link to `contact.html?plan=Starter`, `?plan=Growth`, or `?plan=Complete`. `script.js` reads the query string and pre-fills the form note.
-- Service links use deep links such as `services.html?service=bir#service-explorer`; the explorer selects that service and scrolls it into view.
-- Audience deep links use `who-we-help.html?audience=ofws#audience-explorer`.
+- Service links use deep links such as `services.html?service=bir#service-explorer`; the combined explorer selects that service and scrolls it into view.
+- Audience deep links use `services.html?service=who-ofws#service-explorer`. The old `who-we-help.html?audience=ofws` URL redirects to the matching audience.
 - The homepage intentionally links out to the four main pages instead of repeating their content.
 
 ## Before publishing — replace the placeholders
@@ -78,7 +78,7 @@ Fonts are self-hosted at the site root so every browser and device renders the s
 
 - Semantic landmarks, skip links, breadcrumb navigation, and visible focus styles.
 - Mobile menu supports Escape and closes when a link is chosen.
-- Service and audience explorers are keyboard accessible with arrow, Home, and End keys; the active panel is linked with `aria-controls`.
+- The combined service and audience explorer is keyboard accessible with arrow, Home, and End keys; the active panel is linked with `aria-controls`.
 - Form errors are announced and tied to their fields.
 - Animations respect `prefers-reduced-motion`.
 - Without JavaScript, all explorer panels remain visible, so no content is lost; the form falls back to `mailto:`.
