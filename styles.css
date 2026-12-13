@@ -5829,39 +5829,49 @@ button {
 /* Services + audience directory: collapsed groups, names only */
 
 .directory-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
   margin-top: 1.2rem;
 }
 
-.directory-layout .accordion-group-summary {
-  min-height: 78px;
-  padding: 1rem 1.1rem;
-  gap: 0.8rem;
+.directory-panel {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
 }
 
-.directory-layout .group-icon {
+.directory-panel-head {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-height: 88px;
+  padding: 1rem 1.1rem;
+  background: var(--cream);
+}
+
+.directory-panel-head .group-icon {
   width: 42px;
   height: 42px;
   font-size: 1.25rem;
 }
 
-.directory-layout .group-title {
-  font-size: 1.35rem;
+.directory-panel-head .group-title {
+  font-size: 1.45rem;
 }
 
-.directory-layout .group-chevron {
-  margin-left: auto;
-}
-
-.directory-list {
+.directory-items {
   display: grid;
   padding: 0.3rem 0.7rem 0.6rem;
 }
 
-.directory-list li {
+.directory-row {
   display: flex;
   align-items: center;
   gap: 0.65rem;
-  padding: 0.55rem 0.35rem;
+  padding: 0.68rem 0.35rem;
   border-bottom: 1px solid var(--line);
   color: var(--ink);
   font-size: 0.9rem;
@@ -5869,150 +5879,31 @@ button {
   line-height: 1.35;
 }
 
-.directory-list li:last-child {
+.directory-row:last-child {
   border-bottom: 0;
 }
 
-.directory-list .acc-icon {
+.directory-row .acc-icon {
   width: 32px;
   height: 32px;
 }
 
-.directory-list .acc-icon svg {
+.directory-row .acc-icon svg {
   width: 17px;
   height: 17px;
 }
 
-.directory-list .acc-icon.is-emoji {
+.directory-row .acc-icon.is-emoji {
   font-size: 1rem;
-}
-
-/* Nested service / audience dropdowns */
-
-.directory-items {
-  padding: 0.3rem 0.55rem 0.55rem;
-}
-
-.directory-item {
-  border-bottom: 1px solid var(--line);
-}
-
-.directory-item:last-child {
-  border-bottom: 0;
-}
-
-.directory-trigger {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.6rem 0.35rem;
-  border-radius: 8px;
-  cursor: pointer;
-  list-style: none;
-  transition: background-color 0.2s ease;
-}
-
-.directory-trigger::-webkit-details-marker {
-  display: none;
-}
-
-.directory-trigger:hover {
-  background: rgba(16, 42, 67, 0.035);
-}
-
-.directory-item[open] > .directory-trigger {
-  background: rgba(233, 180, 76, 0.09);
-}
-
-.directory-item[open] > .directory-trigger .acc-chevron {
-  margin-top: 0.35rem;
-  margin-bottom: 0;
-  border-color: var(--teal);
-  transform: rotate(225deg);
-}
-
-.directory-trigger .acc-icon {
-  width: 32px;
-  height: 32px;
-}
-
-.directory-trigger .acc-icon svg {
-  width: 17px;
-  height: 17px;
-}
-
-.directory-trigger .acc-icon.is-emoji {
-  font-size: 1rem;
-}
-
-.directory-name {
-  color: var(--ink);
-  font-size: 0.9rem;
-  font-weight: 600;
-  line-height: 1.3;
-}
-
-.directory-trigger .acc-chevron {
-  margin-left: auto;
-}
-
-.directory-sublist {
-  padding: 0.05rem 0.45rem 0.75rem 2.85rem;
-  list-style: disc;
-}
-
-.directory-sublist li {
-  margin: 0.18rem 0;
-  color: var(--ink-soft);
-  font-size: 0.82rem;
-  line-height: 1.4;
-}
-
-.directory-sublist li::marker {
-  color: var(--teal);
 }
 
 @media (min-width: 781px) {
   .directory-layout {
+    grid-template-columns: 1fr 1fr;
     align-items: stretch;
   }
-
-  .directory-layout .accordion-group {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .directory-layout .accordion-group:not([open]) .accordion-group-summary {
-    min-height: 370px;
-    flex: 1;
-    flex-direction: column;
-    justify-content: center;
-    gap: 1rem;
-    padding: 2rem;
-    text-align: center;
-    background:
-      radial-gradient(circle at 50% 38%, rgba(233, 180, 76, 0.16), transparent 60%),
-      var(--cream);
-  }
-
-  .directory-layout .accordion-group:not([open]) .group-icon {
-    width: 82px;
-    height: 82px;
-    border-radius: 22px;
-    font-size: 2.3rem;
-    box-shadow: 0 22px 40px -26px rgba(16, 42, 67, 0.55);
-  }
-
-  .directory-layout .accordion-group:not([open]) .group-title {
-    font-size: 2rem;
-  }
-
-  .directory-layout .accordion-group:not([open]) .group-chevron {
-    width: 11px;
-    height: 11px;
-    margin: 0.35rem 0 0;
-  }
 }
+
 
 
 
