@@ -1,8 +1,8 @@
 # Balanse — accounting site for Filipinos
 
-A responsive multi-page website for an accounting / bookkeeping practice serving Filipino freelancers, small businesses, and families abroad.
+**[Visit the live website →](https://jo42sites.github.io/Accounting-Services-for-Filos/)**
 
-![Balanse homepage](screenshot.png)
+A responsive multi-page website for an accounting / bookkeeping practice serving Filipino freelancers, small businesses, and families abroad.
 
 ## Preview locally
 
@@ -72,7 +72,7 @@ Colors, fonts, spacing, and radii are CSS custom properties at the top of `style
 }
 ```
 
-Fonts are self-hosted in `fonts/` so every browser and device renders the same typography without depending on Google Fonts.
+Fonts are self-hosted at the site root so every browser and device renders the same typography without depending on Google Fonts.
 
 ## Accessibility notes
 

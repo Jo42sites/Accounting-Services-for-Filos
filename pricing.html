@@ -49,19 +49,22 @@
 
   <main id="main">
 
-    <section class="section" style="padding-top:clamp(2.5rem,5vw,4rem);">
+    <section class="section section-page">
       <div class="container">
-        <h1 class="page-title">Pricing</h1>
-
-
-        <h2 class="sr-only">Monthly accounting plans</h2>
-        <div class="billing-toggle-wrap" data-reveal>
-          <div class="billing-toggle" role="group" aria-label="Billing period">
-            <button type="button" class="is-active" data-billing="monthly" aria-pressed="true">Monthly</button>
-            <button type="button" data-billing="annual" aria-pressed="false">Annual</button>
+        <div class="pricing-head">
+          <div>
+            <h1 class="page-title">Pricing</h1>
+            <p class="page-lead">Flat monthly fees, clear inclusions, and no surprise invoices.</p>
+          </div>
+          <div class="billing-toggle-wrap" data-reveal>
+            <div class="billing-toggle" role="group" aria-label="Billing period">
+              <button type="button" class="is-active" data-billing="monthly" aria-pressed="true">Monthly</button>
+              <button type="button" data-billing="annual" aria-pressed="false">Annual</button>
+            </div>
           </div>
         </div>
 
+        <h2 class="sr-only">Monthly accounting plans</h2>
         <div class="pricing-grid">
           <article class="price-card" data-reveal>
             <div class="price-head">
@@ -125,8 +128,8 @@
           </article>
         </div>
 
-
-        <div class="pricing-subsection" data-reveal>
+        <div class="pricing-lower">
+          <div class="pricing-subsection" data-reveal>
           <h2>One-time services</h2>
           <div class="addon-grid">
             <article class="addon-card">
@@ -162,6 +165,7 @@
             </span>
           </div>
         </aside>
+        </div>
 
       </div>
     </section>

@@ -3315,10 +3315,6 @@ button {
     gap: 2.5rem;
   }
 
-  .contact-panel .form-card {
-    order: -1;
-  }
-
   .contact-copy {
     max-width: 600px;
   }
@@ -4439,3 +4435,799 @@ button {
     animation: none;
   }
 }
+
+/* =========================================================
+   Viewport-fit desktop layout
+   Each page is designed to fit a 1440×900 screen without
+   page scrolling, while staying flexible on smaller screens.
+   ========================================================= */
+
+.page-lead {
+  max-width: 64ch;
+  margin-top: 0.55rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.section-page {
+  padding-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.contact-section {
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.pricing-head {
+  display: block;
+}
+
+.pricing-lower {
+  display: block;
+}
+
+.faq-page-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.explorer-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.explorer-foot p {
+  max-width: 58ch;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.services-includes-label {
+  margin-top: 2.5rem;
+}
+
+.contact-next-head {
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 1051px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  main {
+    display: flex;
+    flex: 1 0 auto;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .site-footer {
+    margin-top: auto;
+  }
+
+  /* Header */
+
+  .header-inner {
+    min-height: 64px;
+    gap: 1.5rem;
+  }
+
+  .brand {
+    gap: 0.6rem;
+  }
+
+  .brand-mark {
+    width: 36px;
+    height: 36px;
+  }
+
+  .brand-name {
+    font-size: 1.3rem;
+  }
+
+  .brand-tag {
+    margin-top: 0.08rem;
+    font-size: 0.55rem;
+  }
+
+  .site-nav {
+    gap: 1.4rem;
+  }
+
+  .site-nav > a:not(.btn) {
+    font-size: 0.92rem;
+  }
+
+  /* Shared page heading */
+
+  .page-title {
+    font-size: 2.55rem;
+  }
+
+  .page-lead {
+    margin-top: 0.35rem;
+    font-size: 0.92rem;
+  }
+
+  .section-page {
+    padding-top: 1.35rem;
+    padding-bottom: 1.4rem;
+  }
+
+  .contact-section {
+    padding-bottom: 1.4rem;
+  }
+
+  /* Footer */
+
+  .site-footer {
+    padding: 0.9rem 0 0.65rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 1rem 2.2rem;
+  }
+
+  .footer-brand p {
+    display: none;
+  }
+
+  .brand-light .brand-mark {
+    width: 34px;
+    height: 34px;
+  }
+
+  .brand-light .brand-name {
+    font-size: 1.25rem;
+  }
+
+  .brand-light .brand-tag {
+    font-size: 0.54rem;
+  }
+
+  .footer-col h3 {
+    display: none;
+  }
+
+  .footer-col ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 1.1rem;
+  }
+
+  .footer-contact {
+    justify-content: flex-end;
+  }
+
+  .footer-col li,
+  .footer-col a {
+    font-size: 0.8rem;
+    line-height: 1.45;
+  }
+
+  .footer-bottom {
+    margin-top: 0.65rem;
+    padding-top: 0.55rem;
+    font-size: 0.7rem;
+  }
+
+  .footer-disclaimer {
+    font-size: 0.68rem;
+  }
+
+  /* Home */
+
+  body.home .hero {
+    padding: 2.4rem 0 0;
+  }
+
+  body.home .hero h1 {
+    margin-top: 0.5rem;
+    font-size: clamp(3.4rem, 5.4vw, 4.8rem);
+    line-height: 0.96;
+  }
+
+  body.home .hero-lead {
+    margin-top: 0.85rem;
+    font-size: 1.06rem;
+    line-height: 1.55;
+  }
+
+  body.home .hero-actions {
+    margin-top: 1.25rem;
+  }
+
+  body.home #explore {
+    padding: 1.4rem 0 1.2rem;
+  }
+
+  body.home .explore-grid {
+    margin-top: 1.1rem;
+    gap: 1rem;
+  }
+
+  body.home .explore-card {
+    min-height: 0;
+    padding: 1.2rem 1.25rem;
+  }
+
+  body.home .explore-icon {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 0.75rem;
+    border-radius: 12px;
+    font-size: 1.3rem;
+  }
+
+  body.home .explore-card h3 {
+    font-size: 1.2rem;
+  }
+
+  body.home .explore-card p {
+    margin-top: 0.3rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  body.home .explore-card .text-link {
+    padding-top: 0.9rem;
+    font-size: 0.88rem;
+  }
+
+  /* Services and audience explorers */
+
+  .explorer {
+    grid-template-columns: 268px minmax(0, 1fr);
+    align-items: stretch;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  .explorer-picker {
+    position: static;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+    padding: 0;
+    overflow: visible;
+    scroll-snap-type: none;
+  }
+
+  .explorer-option {
+    flex: none;
+    width: 100%;
+    padding: 0.5rem 0.65rem;
+    gap: 0.6rem;
+    border-radius: 11px;
+  }
+
+  .explorer-option:hover {
+    transform: translateX(2px);
+  }
+
+  .explorer-option .icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+  }
+
+  .explorer-option .icon svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .explorer-option .icon.is-emoji {
+    font-size: 1rem;
+  }
+
+  .explorer-option strong {
+    font-size: 0.84rem;
+  }
+
+  .explorer-option small {
+    margin-top: 0.05rem;
+    font-size: 0.66rem;
+    line-height: 1.25;
+  }
+
+  .option-arrow {
+    font-size: 0.8rem;
+  }
+
+  .explorer-panels {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .js .explorer-panel.is-active {
+    flex: 1;
+  }
+
+  .panel-copy {
+    padding: 1.2rem 1.45rem;
+  }
+
+  .explorer[data-explorer="service"] .panel-copy .eyebrow,
+  .explorer[data-explorer="audience"] .panel-copy h2.eyebrow {
+    font-size: 1.45rem;
+    letter-spacing: 0.1em;
+  }
+
+  .includes-grid {
+    margin-top: 0.6rem;
+    padding-top: 0.6rem;
+    gap: 0.3rem 0.9rem;
+  }
+
+  .explorer[data-explorer="service"] .includes-grid li,
+  .explorer[data-explorer="audience"] .includes-grid li {
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+
+  .panel-meta {
+    margin-top: 0.7rem;
+    padding-top: 0.6rem;
+  }
+
+  .panel-meta .btn {
+    padding: 0.55rem 0.9rem;
+    font-size: 0.84rem;
+  }
+
+  .explorer[data-explorer="service"] .panel-art,
+  .explorer[data-explorer="audience"] .panel-art {
+    min-height: 0;
+  }
+
+  .explorer[data-explorer="service"] .panel-art::before,
+  .explorer[data-explorer="audience"] .panel-art::before {
+    width: 150px;
+    height: 150px;
+    box-shadow:
+      0 0 0 22px rgba(16, 42, 67, 0.025),
+      0 0 0 44px rgba(16, 42, 67, 0.015);
+  }
+
+  .explorer-foot {
+    margin-top: 1rem;
+    padding-top: 0.8rem;
+  }
+
+  .explorer-foot p {
+    font-size: 0.82rem;
+  }
+
+  .services-includes-label {
+    margin-top: 0.9rem;
+  }
+
+  .mini-features {
+    margin-top: 0.7rem;
+    gap: 0.7rem;
+  }
+
+  .mini-feature {
+    padding: 0.55rem 0.8rem;
+  }
+
+  .mini-feature svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .mini-feature strong {
+    font-size: 0.82rem;
+  }
+
+  /* Pricing */
+
+  .pricing-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  .pricing-head .billing-toggle-wrap {
+    margin: 0 0 0.15rem;
+  }
+
+  .billing-toggle button {
+    padding: 0.45rem 0.85rem;
+    font-size: 0.82rem;
+  }
+
+  .pricing-grid {
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  .price-card {
+    padding: 1.2rem 1.25rem;
+  }
+
+  .plan-icon {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 0.4rem;
+    border-radius: 9px;
+  }
+
+  .plan-icon svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .price-head h3 {
+    font-size: 1.2rem;
+  }
+
+  .price-head p {
+    margin-top: 0.2rem;
+    font-size: 0.82rem;
+  }
+
+  .price-line {
+    margin-top: 0.75rem;
+  }
+
+  .price {
+    font-size: 2.25rem;
+  }
+
+  .per {
+    font-size: 0.8rem;
+  }
+
+  .billing-note {
+    display: none;
+  }
+
+  .price-card .btn-block {
+    margin-top: 0.7rem;
+    padding: 0.55rem 0.7rem;
+    font-size: 0.84rem;
+  }
+
+  .price-features {
+    gap: 0.3rem;
+    margin-top: 0.8rem;
+    padding-top: 0.7rem;
+  }
+
+  .price-features li {
+    font-size: 0.83rem;
+    line-height: 1.4;
+  }
+
+  .popular-badge {
+    top: -10px;
+    padding: 0.24rem 0.6rem;
+    font-size: 0.58rem;
+  }
+
+  .pricing-lower {
+    display: block;
+    margin-top: 1rem;
+  }
+
+  .pricing-subsection {
+    display: block;
+    margin: 0;
+    padding: 0;
+    border-top: 0;
+  }
+
+  .pricing-subsection h2 {
+    margin-bottom: 0.45rem;
+    font-size: 1rem;
+  }
+
+  .addon-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.6rem;
+    margin-top: 0;
+  }
+
+  .addon-card {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+    align-items: center;
+    column-gap: 0.55rem;
+    row-gap: 0.08rem;
+    padding: 0.5rem 0.65rem;
+  }
+
+  .addon-icon {
+    grid-row: 1 / span 2;
+    width: 34px;
+    height: 34px;
+    margin: 0;
+    border-radius: 9px;
+  }
+
+  .addon-icon svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .addon-card h3 {
+    grid-column: 2;
+    grid-row: 1;
+    font-size: 0.86rem;
+    line-height: 1.2;
+  }
+
+  .addon-card p {
+    grid-column: 2;
+    grid-row: 2;
+    margin-top: 0;
+    font-size: 0.72rem;
+    line-height: 1.35;
+  }
+
+  .addon-price {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    margin-top: 0;
+    padding: 0.12rem 0.38rem;
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
+
+  .pricing-note {
+    display: block;
+    margin: 0.7rem 0 0;
+    padding: 0.45rem 0.85rem;
+  }
+
+  .pricing-note-body {
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+  }
+
+  .note-item {
+    font-size: 0.8rem;
+  }
+
+  .note-item + .note-item {
+    padding-top: 0;
+    padding-left: 1rem;
+    border-top: 0;
+    border-left: 1px dashed rgba(122, 76, 0, 0.25);
+  }
+
+  /* FAQ */
+
+  .faq-page-solo {
+    max-width: none;
+  }
+
+  .faq-page-head {
+    margin-bottom: 1rem;
+  }
+
+  .faq-page-head .btn {
+    margin-bottom: 0.15rem;
+  }
+
+  .faq-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 1.2rem;
+  }
+
+  .faq-group {
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .faq-group h2 {
+    margin-bottom: 0.2rem;
+    font-size: 1.05rem;
+  }
+
+  .faq-list {
+    border-top: 1px solid var(--line);
+  }
+
+  .faq-list details {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .faq-list details:last-child {
+    border-bottom: 0;
+  }
+
+  .faq-list summary {
+    gap: 0.8rem;
+    padding: 0.45rem 0;
+    font-size: 0.85rem;
+    line-height: 1.35;
+  }
+
+  .faq-icon {
+    width: 20px;
+    height: 20px;
+    font-size: 0.85rem;
+  }
+
+  .faq-body {
+    max-width: none;
+    padding: 0 0.4rem 0.65rem 0;
+    font-size: 0.82rem;
+    line-height: 1.55;
+  }
+
+  /* Contact */
+
+  .contact-panel {
+    grid-template-columns: 0.92fr 1.08fr;
+    align-items: center;
+    gap: 2.2rem;
+    padding: 1.5rem 1.7rem;
+    border-radius: 26px;
+  }
+
+  .contact-copy h2 {
+    margin-top: 0.55rem;
+    font-size: 2.05rem;
+  }
+
+  .contact-lead {
+    margin-top: 0.65rem;
+    font-size: 0.88rem;
+    line-height: 1.55;
+  }
+
+  .contact-direct {
+    gap: 0.6rem;
+    margin-top: 0.9rem;
+  }
+
+  .contact-direct-item {
+    gap: 0.7rem;
+  }
+
+  .contact-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+  }
+
+  .contact-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .contact-direct-item div > span {
+    font-size: 0.58rem;
+  }
+
+  .contact-direct-item a,
+  .contact-direct-item p {
+    font-size: 0.84rem;
+    line-height: 1.4;
+  }
+
+  .form-card {
+    padding: 1.1rem 1.2rem;
+    border-radius: 18px;
+  }
+
+  .form-card h2 {
+    font-size: 1.22rem;
+  }
+
+  .form-sub {
+    margin-top: 0.2rem;
+    font-size: 0.8rem;
+  }
+
+  #consult-form {
+    gap: 0.5rem;
+    margin-top: 0.65rem;
+  }
+
+  .form-row {
+    gap: 0.6rem;
+  }
+
+  .field {
+    gap: 0.3rem;
+  }
+
+  .field label {
+    font-size: 0.74rem;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    padding: 0.45rem 0.65rem;
+    border-radius: 9px;
+    font-size: 0.84rem;
+  }
+
+  .field textarea {
+    min-height: 58px;
+  }
+
+  .field-error {
+    font-size: 0.7rem;
+  }
+
+  .form-status {
+    min-height: 0;
+    font-size: 0.75rem;
+  }
+
+  .form-note {
+    font-size: 0.7rem;
+  }
+
+  .contact-next-head {
+    margin-top: 0.85rem;
+  }
+
+  .contact-next-head .eyebrow {
+    font-size: 0.7rem;
+  }
+
+  .next-steps {
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+  }
+
+  .next-step {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    column-gap: 0.65rem;
+    align-items: start;
+    padding: 0.7rem 0.85rem;
+  }
+
+  .next-step span {
+    grid-row: 1 / span 2;
+    font-size: 0.88rem;
+  }
+
+  .next-step h3 {
+    margin: 0;
+    font-size: 0.88rem;
+  }
+
+  .next-step p {
+    margin-top: 0.15rem;
+    font-size: 0.76rem;
+    line-height: 1.45;
+  }
+
+  .contact-section .section-lead {
+    margin-top: 0.6rem;
+    font-size: 0.85rem;
+  }
+}
+
